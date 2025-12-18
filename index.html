@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Invoice Generator</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<div class="wrapper">
+
+    <div class="card">
+        <h2 class="title">
+            🧾 Simple Invoice Generator
+        </h2>
+        <p class="tax-info">Tax Rate: 18% GST (Hardcoded in JS)</p>
+
+        <button class="add-btn" onclick="addItem()">+ Add New Item</button>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Item Name</th>
+                    <th>Price/Unit</th>
+                    <th>Quantity</th>
+                    <th>Line Total</th>
+                    <th></th>
+                </tr>
+            </thead>
+
+            <tbody id="tableBody"></tbody>
+        </table>
+
+        <div class="summary">
+            <p>Subtotal: <span id="subtotal">0.00</span></p>
+            <p>Tax (18%): <span id="taxAmount">0.00</span></p>
+            <p class="grand">GRAND TOTAL: <span id="grandTotal">0.00</span></p>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
